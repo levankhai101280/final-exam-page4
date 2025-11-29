@@ -1,0 +1,170 @@
+/* --- Cấu hình chung --- */
+:root {
+  --primary-color: #3b82f6; /* Xanh dương hiện đại */
+  --bg-dark: #111827;       /* Nền tối */
+  --card-bg: #1f2937;       /* Nền card/bảng */
+  --text-main: #f9fafb;     /* Chữ trắng sáng */
+  --text-muted: #9ca3af;    /* Chữ xám mờ */
+  --border-color: #374151;  /* Màu đường viền */
+}
+
+.profile-container {
+  padding: 2rem;
+  color: var(--text-main);
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* --- Header --- */
+.profile-container h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(to right, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.profile-address {
+  font-family: 'Courier New', Courier, monospace; /* Font kiểu code */
+  background: rgba(55, 65, 81, 0.5);
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: #60a5fa;
+  display: inline-block;
+  font-size: 0.9rem;
+  border: 1px solid var(--border-color);
+  margin-bottom: 3rem;
+  letter-spacing: 0.5px;
+}
+
+/* --- Sections (Tiêu đề từng mục) --- */
+section {
+  margin-bottom: 4rem;
+}
+
+section h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--primary-color);
+  padding-left: 1rem;
+  color: var(--text-main);
+}
+
+/* --- Loading State --- */
+.profile-loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  margin-top: 5rem;
+  animation: pulse 1.5s infinite;
+}
+
+/* --- NFT Grid Layout (Responsive) --- */
+.nft-grid {
+  display: grid;
+  /* Tự động tính toán số cột: tối thiểu 250px, tối đa 1fr */
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* Style cho thông báo trống */
+.nft-grid p {
+  color: var(--text-muted);
+  font-style: italic;
+  grid-column: 1 / -1; /* Chiếm trọn hàng */
+}
+
+/* --- Transaction Table (Lịch sử giao dịch) --- */
+.tx-table-wrapper {
+  overflow-x: auto; /* Cho phép cuộn ngang trên mobile */
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.tx-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+.tx-table thead {
+  background-color: #374151;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.tx-table th, 
+.tx-table td {
+  padding: 16px 24px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tx-table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.tx-table tbody tr:hover {
+  background-color: rgba(59, 130, 246, 0.1); /* Hover màu xanh nhẹ */
+}
+
+.tx-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Màu sắc đặc biệt cho các cột */
+.tx-table td:first-child {
+  font-weight: bold;
+  color: var(--text-main);
+}
+
+.tx-table td:nth-child(2), /* Cột Người mua */
+.tx-table td:nth-child(3) { /* Cột Người bán */
+  font-family: monospace;
+  color: #93c5fd;
+}
+
+.tx-table td:last-child { /* Cột Giá */
+  font-weight: bold;
+  color: #34d399; /* Màu xanh lá tiền tệ */
+}
+
+/* --- Animations --- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 1rem;
+  }
+  
+  .profile-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .nft-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100%, 1fr)); /* 1 cột trên mobile */
+  }
+
+  .tx-table th, .tx-table td {
+    padding: 12px 16px; /* Giảm padding bảng */
+  }
+}

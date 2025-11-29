@@ -1,0 +1,137 @@
+/* --- NFT Card Container --- */
+.nft-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg, #1c1c1e);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  color: #fff;
+}
+
+.nft-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+}
+
+/* --- NFT Image --- */
+.nft-image {
+  max-width: 220px;
+  object-fit: contain; /* ✅ hiện đầy đủ ảnh */
+  /* background-color: #111; nền đen hoặc trắng cho đẹp */
+  /* border-bottom: 1px solid rgba(255, 255, 255, 0.1); */
+  padding: 8px;
+  /* border: 1px solid black; */
+  margin: auto;
+}
+
+.nft-card:hover .nft-image {
+  opacity: 0.9;
+}
+
+/* --- Content Section --- */
+.nft-card-content {
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nft-card-content h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  color: #f2f2f2;
+}
+
+.nft-card-content p {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin: 0;
+  min-height: 36px;
+}
+
+/* --- Footer Section --- */
+.nft-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-top: 6px;
+}
+
+.nft-price {
+  font-weight: 600;
+  color: #00ffa3;
+  font-size: 1rem;
+}
+
+.nft-not-sale {
+  color: #f66;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/* --- Buy Button --- */
+.nft-buy-btn {
+  background: linear-gradient(135deg, #00ffa3, #00c3ff);
+  border: none;
+  color: #111;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nft-buy-btn:hover {
+  background: linear-gradient(135deg, #00c3ff, #00ffa3);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 255, 200, 0.3);
+}
+
+.nft-buy-btn:disabled {
+  background: #555;
+  color: #bbb;
+  cursor: not-allowed;
+}
+
+/* --- Auction Button --- */
+.auction-toggle-btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: rgba(0, 255, 200, 0.1);
+  border: 1px solid rgba(0, 255, 200, 0.3);
+  border-radius: 8px;
+  color: #00ffa3;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.auction-toggle-btn:hover {
+  background: rgba(0, 255, 200, 0.2);
+  transform: scale(1.02);
+}
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  .nft-card {
+    border-radius: 12px;
+  }
+  .nft-image {
+    height: 200px;
+  }
+  .nft-card-content {
+    padding: 12px;
+  }
+  .nft-buy-btn,
+  .auction-toggle-btn {
+    width: 100%;
+  }
+}

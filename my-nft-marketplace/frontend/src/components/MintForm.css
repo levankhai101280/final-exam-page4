@@ -1,0 +1,98 @@
+.mint-form {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(145deg, #1f1f2b, #111118);
+  border: 1px solid #2d2d3a;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.mint-form:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(100, 100, 255, 0.25);
+}
+
+.mint-form h3 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #a5b4fc;
+}
+
+.mint-form input[type='text'],
+.mint-form textarea {
+  width: 100%;
+  background: #1a1a26;
+  border: 1px solid #33334d;
+  border-radius: 10px;
+  color: #eee;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mint-form input[type='text']:focus,
+.mint-form textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 6px #6366f1;
+}
+
+.mint-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.mint-form label {
+  display: block;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.mint-form input[type='file'] {
+  display: block;
+  width: 100%;
+  margin-bottom: 20px;
+  background-color: #111118;
+  color: #ccc;
+  border: 1px dashed #444;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.mint-form input[type='file']:hover {
+  border-color: #6366f1;
+  background: #1c1c2a;
+}
+
+.mint-form button {
+  width: 100%;
+  background: linear-gradient(90deg, #6366f1, #4f46e5);
+  border: none;
+  color: #fff;
+  padding: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.mint-form button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+}
+
+.mint-form button:active {
+  transform: scale(0.98);
+  box-shadow: 0 0 8px rgba(99, 102, 241, 0.3);
+}

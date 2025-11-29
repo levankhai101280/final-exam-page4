@@ -1,0 +1,125 @@
+.auction-panel {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+}
+
+.auction-panel h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  text-align: center;
+  color: #1f2937;
+}
+
+.auction-panel p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.bid-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  justify-content: center;
+}
+
+.bid-actions input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.bid-actions input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.bid-actions button {
+  padding: 8px 16px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.bid-actions button:disabled {
+  background: #6b7280;
+  cursor: not-allowed;
+}
+
+.bid-actions button:hover:not(:disabled) {
+  background: #059669;
+}
+
+.seller-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.seller-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.seller-actions button:first-child {
+  background: #3b82f6;
+  color: white;
+}
+
+.seller-actions button:first-child:hover {
+  background: #2563eb;
+}
+
+.seller-actions button:last-child {
+  background: #ef4444;
+  color: white;
+}
+
+.seller-actions button:last-child:hover {
+  background: #dc2626;
+}
+
+.no-auction {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.no-auction button {
+  padding: 10px 18px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.no-auction button:hover {
+  background: #4f46e5;
+}
+
+.auction-loading {
+  text-align: center;
+  font-size: 1rem;
+  color: #6b7280;
+  padding: 20px;
+}

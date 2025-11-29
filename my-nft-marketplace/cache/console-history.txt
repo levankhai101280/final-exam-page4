@@ -1,0 +1,11 @@
+const address = "0x9A676e781A523b5d0C0e43731313A708CB607508";
+const [deployer, user1] = await ethers.getSigners();
+console.log("TokenURI:", uri);
+// 4️⃣ Kiểm tra tokenURI của NFT đầu ticonst uri = await contract.tokenURI(1);
+const contract = await ethers.getContractAt("MyNFTMarketplace", address);
+// 3️⃣ Lấy instance contract
+const address = "0xYourDeployedContractAddress";
+ Gán địa chỉ contract (thay bằng địa chỉ sau khi deploy)
+// 2️⃣
+const [dep
+// 1️⃣ Import ethers từ Hardhat runtime
